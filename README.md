@@ -129,11 +129,16 @@ The project focuses on answering the following business questions:
 
 ---
 
-# 📊 Dashboard Preview
 
-<!-- DashBoard.xlsx -->
 
-<!-- Screenshot 2026-12-30 111329.png -->Screenshot 2026-12-30 111329.png
+<h1>📊 Dashboard Preview</h1>
+
+<div align="center">
+
+<img src="Screenshot 2026-12-30 111329.png" alt="Excel Sales Dashboard" width="100%">
+
+</div>
+
 
 ---
 
