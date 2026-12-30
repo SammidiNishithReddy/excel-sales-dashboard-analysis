@@ -131,9 +131,9 @@ The project focuses on answering the following business questions:
 
 # 📊 Dashboard Preview
 
-<!-- Upload dashboard_preview.png and uncomment the following line -->
+<!-- DashBoard.xlsx -->
 
-<!-- ![Excel Sales Dashboard](dashboard_preview.png) -->Screenshot 2026-12-30 111329.png
+<!-- Screenshot 2026-12-30 111329.png -->Screenshot 2026-12-30 111329.png
 
 ---
 
