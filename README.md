@@ -133,7 +133,7 @@ The project focuses on answering the following business questions:
 
 <!-- Upload dashboard_preview.png and uncomment the following line -->
 
-<!-- ![Excel Sales Dashboard](dashboard_preview.png) -->
+<!-- ![Excel Sales Dashboard](dashboard_preview.png) -->Screenshot 2026-12-30 111329.png
 
 ---
 
